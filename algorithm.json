@@ -1,0 +1,36 @@
+{
+  "slug": "qaoa",
+  "name": "Quantum Approximate Optimization Algorithm (QAOA)",
+  "version": "1.0.0",
+  "author": "iniestarchen",
+  "license": "Apache-2.0",
+  "description": "Approximate combinatorial optimization using alternating problem and mixer unitaries. This 4-qubit example targets a MaxCut problem on a 4-node ring graph with p=1.",
+  "industries": [
+    "chemistry"
+  ],
+  "techniques": [
+    "gate"
+  ],
+  "difficulty": "intermediate",
+  "computation_model": "gate",
+  "algorithm_type": "circuit",
+  "qubit_count": 4,
+  "tags": [
+    "variational",
+    "qaoa",
+    "maxcut",
+    "optimization",
+    "combinatorial",
+    "hybrid"
+  ],
+  "access": "open",
+  "source": "official",
+  "metadata": {
+    "complexity_classical": "Optimizer-dependent",
+    "complexity_quantum": "O(p * m) where p=depth, m=edges",
+    "year_introduced": 2014,
+    "references": [
+      "https://arxiv.org/abs/1411.4028"
+    ]
+  }
+}
